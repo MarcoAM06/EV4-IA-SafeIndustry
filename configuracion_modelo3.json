@@ -1,0 +1,10 @@
+{
+    "umbral": 0.3,
+    "variables": [
+        "temperatura_c",
+        "vibracion_mm_s",
+        "horas_operacion",
+        "dias_desde_mantencion",
+        "presion_bar"
+    ]
+}
